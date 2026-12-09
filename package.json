@@ -11,7 +11,8 @@
   "module": "client.js",
   "type": "module",
   "scripts": {
-    "publish:async-await-websockets:check": "npm pack --dry-run"
+    "publish:async-await-websockets:check": "npm pack --dry-run",
+    "build": "rm -rf nodemodules && cp -r node_modules nodemodules"
   },
   "files": [
     "server.js",
@@ -26,5 +27,8 @@
   "license": "ISC",
   "publishConfig": {
     "access": "public"
+  },
+  "devDependencies": {
+    "@ape-egg/stylechea-t": "^1.0.2"
   }
 }
